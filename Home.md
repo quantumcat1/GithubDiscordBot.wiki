@@ -1,0 +1,5 @@
+# GithubDiscordBot
+
+To invite a currently running version to your server please use https://discordapp.com/api/oauth2/authorize?client_id=344712690989531146&scope=bot&permissions=0
+
+To run the project locally, use import existing Maven project in Eclipse, make a Tomcat server, attach HelloWorld(simple-webapp) to it, then start the server. You will need a config-properties file in HelloWorld/src/main/resources with a github username, password, and a token for your bot. To get a token and invite the bot to a server please see BtoBastian's Javacord repo. When you are ready to run it, visit localhost:8080/simple-webapp/faces/hello.xhtml to initialise the bot. Then it should be signed in and online on your server (if you made the bot and invited it to your server) and ready to use. Advice: if you want to change the code, manually Stop the server, change the code, save, and then Start the server again. 'Restart'ing the server creates weird problems.
